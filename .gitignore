@@ -1,6 +1,37 @@
+# Zig build artifacts
 .zig-cache/
 zig-out/
 zig-pkg/
-*.o
 
+# Compiled files
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+
+# Temporary files
 tmp/
+temp/
+*.tmp
+*.swp
+*.swo
+*~
+
+# Editor and IDE
+.vscode/*
+!.vscode/launch.json
+!.vscode/tasks.json
+!.vscode/extensions.json
+.idea/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
