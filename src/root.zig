@@ -2,6 +2,8 @@ const std = @import("std");
 
 pub const model = struct {
     pub const Ref = @import("model/Ref.zig");
+    pub const Collection = @import("model/Collection.zig");
+    pub const Entity = @import("model/Entity.zig");
 };
 
 pub const scan = struct {
